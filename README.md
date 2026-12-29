@@ -162,7 +162,8 @@ CI pins compiler and core to `1.0.0-rc3+59b6157b9`. Run:
 
 ```bash
 moon update
-moon check --target all --fmt --deny-warn
+moon fmt --check
+moon check --target all --deny-warn
 moon info --frozen
 moon build --target all --deny-warn --frozen
 moon build --target all --release --deny-warn --frozen

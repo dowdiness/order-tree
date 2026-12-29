@@ -21,7 +21,8 @@ jobs:
         run: |
           moon version --all
           moon update
-          moon check --target all --fmt --deny-warn
+          moon fmt --check
+          moon check --target all --deny-warn
           moon info --frozen
           git diff --exit-code -- moon.mod pkg.generated.mbti
           moon build --target all --deny-warn --frozen
