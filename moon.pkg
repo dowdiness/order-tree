@@ -14,5 +14,3 @@ import {
   "moonbitlang/core/quickcheck",
   "moonbitlang/quickcheck" @qc,
 } for "wbtest"
-
-warnings = "-15-2"

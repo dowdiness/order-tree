@@ -158,7 +158,7 @@ Adjacent elements with the same identity merge automatically (RLE compression). 
 
 ## Verification
 
-CI pins compiler and core to `0.10.21+06da1ed44`. Run:
+CI pins compiler and core to `1.0.0-rc3+59b6157b9`. Run:
 
 ```bash
 moon update
